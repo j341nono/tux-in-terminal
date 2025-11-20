@@ -7,7 +7,8 @@ CRTモニターの走査線やちらつきを再現した画面の中で，イ�
 
 ![TuxTerm Screenshot](assets/image.png)
 
-##　Demo Commands
+
+## Demo Commands
 
 TuxTermを起動したら，以下のコマンドを試してみてください．
 
@@ -56,7 +57,7 @@ npm install
 npm run dev
 ```
 
-本番環境では静的サイトとしての運用を想定しているため，以下のように静的ファイルサーバーを立ち上げる．
+本番環境では静的サイトとしての運用を想定しているため，以下のように静的ファイルサーバーを立ち上げてください．
 ```bash
 npm run build
 npx serve@latest out

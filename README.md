@@ -7,11 +7,6 @@ CRTモニターの走査線やちらつきを再現した画面の中で，イ�
 
 ![TuxTerm Screenshot](assets/image.png)
 
-
-## Demo Commands
-
-TuxTermを起動したら，以下のコマンドを試してみてください．
-
 ### 基本コマンド
 | コマンド | 説明 |
 | --- | --- |
